@@ -1,7 +1,20 @@
+import Image from 'next/image'
+
 export function Hero() {
   return (
     <section className="relative flex min-h-screen items-center justify-center overflow-hidden pt-20">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-primary/20 via-background to-background" />
+      
+      <div className="absolute inset-0 z-0">
+        <Image
+          src="/images/ferrari-red.jpg"
+          alt="Ferrari rossa - Rimappatura ECU Professionale"
+          fill
+          className="object-cover opacity-30"
+          priority
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-background/40" />
+      </div>
       
       <div className="relative z-10 mx-auto max-w-5xl px-6 text-center">
         <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-2">
